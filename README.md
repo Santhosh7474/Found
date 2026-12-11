@@ -271,4 +271,4 @@ Contributions are welcome! Please read [`CONTRIBUTING.md`](./CONTRIBUTING.md) be
 
 ## License
 
-No `LICENSE` file has been added to this repository yet. Please contact the repository owner regarding licensing terms (or add an MIT / Apache-2.0 license once decided).
+This project is licensed under the **MIT License** — see [`LICENSE`](./LICENSE) for full details. Anyone may view and use the software under the MIT terms, while copyright and ownership remain with **Buchala Santhosh**.
