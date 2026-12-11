@@ -7,8 +7,8 @@ Thank you for your interest in contributing to **FOUND** — Smart Campus Lost &
 1. **Fork the repository** on GitHub and clone your fork locally:
 
    ```bash
-   git clone https://github.com/<your-username>/found-campus-lost-and-found.git
-   cd found-campus-lost-and-found
+   git clone https://github.com/Santhosh7474/Found.git
+   cd Found
    ```
 
 2. **Install dependencies:**

@@ -57,7 +57,7 @@ SPA routing and security headers are preconfigured in [`vercel.json`](./vercel.j
 
 1. Push this repository to GitHub on `main`.
 2. Sign in to [vercel.com](https://vercel.com) and click **Add New → Project**.
-3. Import your GitHub repository (`found-campus-lost-and-found`).
+3. Import your GitHub repository (`Santhosh7474/Found`).
 4. Confirm **Framework Preset** is **Vite**, **Root Directory** is `.`, **Build Command** is `npm run build`, and **Output Directory** is `dist`.
 5. **(Optional)** Under **Environment Variables**, add values from `.env.example` if desired (`VITE_APP_NAME=FOUND`, `VITE_DEMO_MODE=true`). No environment variables are required for demo operation.
 6. Click **Deploy**.

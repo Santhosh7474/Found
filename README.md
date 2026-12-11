@@ -89,7 +89,7 @@ On large university campuses, misplaced items such as wireless headphones, backp
 ## Project Structure
 
 ```text
-found-campus-lost-and-found/
+Found/
 ├── docs/
 │   └── screenshots/          # Verified desktop UI screenshots
 ├── public/
@@ -159,8 +159,8 @@ found-campus-lost-and-found/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/found-campus-lost-and-found.git
-cd found-campus-lost-and-found
+git clone https://github.com/Santhosh7474/Found.git
+cd Found
 ```
 
 ### 2. Install dependencies
