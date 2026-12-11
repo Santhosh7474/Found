@@ -1,6 +1,8 @@
 # FOUND — Smart Campus Lost & Found
 
 > **Lost something? Let's bring it home.**
+>
+> **Live Website:** https://found-campus-lost-and-found.vercel.app
 
 **FOUND** is a browser-based, editorial Smart Campus Lost & Found platform designed to reunite students with misplaced belongings quickly, privately, and reliably. Inspired by modern university architecture, museum object catalogues, and physical luggage tags, FOUND replaces scattered group chats and overflowing campus drawers with one searchable, verification-first archive.
 
